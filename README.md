@@ -55,3 +55,7 @@ The regression suite covers open chains, missing cuts, invalid frame/ordering, g
 ## Confidentiality
 
 Keep working directories outside this repository. Never commit customer scans, geometry, reports, dimensions, URLs or object identifiers. The ignore file is a convenience, not an access control. Use generated fixtures for regression tests.
+
+## License
+
+This project's original code and documentation are available under the [MIT License](LICENSE). Third-party projects and dependencies retain their own licenses.
