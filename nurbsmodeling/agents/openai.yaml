@@ -1,0 +1,4 @@
+interface:
+  display_name: "NURBS Modeling"
+  short_description: "Rebuild scanned footwear from editable Rhino curves"
+  default_prompt: "Use $nurbsmodeling to inspect this sole scan, fit editable templates and construct and verify the Rhino model."
